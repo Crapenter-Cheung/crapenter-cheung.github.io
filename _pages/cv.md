@@ -18,7 +18,7 @@ Education
 * B.S. in mathematics and applied Mathematics, Nanjing Normal University, 2024
   * Thesis: A note on the number of the complete bipartite subgraphs
   * Thesis advisor: [Prof. Alina F.Y. Zhao](https://www.researchgate.net/profile/Alina-Zhao)
-  * GPA: 3.88
+  * GPA: 3.85
 
 Conference
 ======
@@ -32,12 +32,13 @@ Conference
 Teaching
 ====
 * Teaching Assistant, Linear Algebra (undergraduate course), Nankai University, Fall 2026.
+* Teaching Assistant, Macdonald polynomials (graduate course), Nankai University, Spring 2026.
 * Teaching Assistant, Calculus II (undergraduate course), Nankai University, Spring 2026.
 
 Skills
 ====
 * Proficient in LaTeX, Matlab, Maple, SageMath.
 * Basic knowledge of C and Python.
-* Mandarin(native), English(fluent).
+* Mandarin(native), English(fluent): TOEFL iBT 5/6 overall (Reading 4.5, Listening 5, Speaking 5, Writing 5.5).
 
 
