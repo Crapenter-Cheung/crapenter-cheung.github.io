@@ -12,6 +12,8 @@ My name is Minhao Zhang (张旻昊 in Chinese, zhāng mín hào in pinyin). I'm 
 
 During my undergraduate studies at Nanjing Normal University, I was very fortunate to have my bachelor’s thesis supervised by [Prof. Alina F.Y. Zhao](https://www.researchgate.net/profile/Alina-Zhao) from the [School of Mathematical Sciences](https://math.njnu.edu.cn/). I am now advised by [Prof. Dun Qiu](https://qiudun123.github.io/).
 
+Here is my [CV](/assets/minhao_zhang_cv.pdf).
+
 You can contact me via the following ways:
 
 [carpentercheungmath@gmail.com](mailto:carpentercheungmath@gmail.com) 
