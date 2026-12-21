@@ -6,6 +6,41 @@ author_profile: true
 ---
 
 ## Preprints
+<div class="pub-card">
+  <h3>A combinatorial formula for modified \( (q,t) \)-Kostka polynomials</h3>
+
+  <p>
+    with
+    <a href="https://www.fgu-math.com/" target="_blank" rel="noopener noreferrer">Feng Gu</a>,
+    <a href="https://peter-guo.com/" target="_blank" rel="noopener noreferrer">Peter L. Guo</a>,
+    and
+    <a href="https://qiudun123.github.io/" target="_blank" rel="noopener noreferrer">Dun Qiu</a>.
+  </p>
+
+  <p>
+    <a href="https://arxiv.org/abs/2612.31157" target="_blank" rel="noopener noreferrer">
+      [arXiv:2612.31157]
+    </a>
+  </p>
+
+  <details>
+    <summary>Abstract</summary>
+    <p>
+      We obtain a positive formula for the modified
+      \( (q,t) \)-Kostka polynomials
+      \( \widetilde{K}_{\lambda\mu}(q,t) \)
+      indexed by standard Young tableaux of shape \( \lambda \).
+      Our construction assigns to every tableau \( T \) a descent set
+      \( D_\mu(T) \) in the diagram of \( \mu \).
+      This set determines a correction to the cocharge of \( T \),
+      which gives the \( q \)-exponent, and a major index giving
+      the \( t \)-exponent.
+      The formula provides a combinatorial proof of the Macdonald
+      positivity conjecture, originally established by
+      <a href="https://arxiv.org/abs/math/0010246" target="_blank" rel="noopener noreferrer">Haiman</a>.
+    </p>
+  </details>
+</div>
 
 <div class="pub-card">
   <h3>A proof of the Theta conjecture</h3>
